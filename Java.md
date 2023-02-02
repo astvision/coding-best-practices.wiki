@@ -1,6 +1,4 @@
-### Код чанартай бичхэд анхаарах зүйлс:
-
-1. Файлын мөрийн уртийг editor-ийн санал болгосон 120 тэмдэгтэд барих. Google, Facebook гэх мэт хөгжүүлэлтийн туршлагатай компаниуд мөрддөг.
+### 1. Файлын мөрийн уртийг editor-ийн санал болгосон 120 тэмдэгтэд барих. Google, Facebook гэх мэт хөгжүүлэлтийн туршлагатай компаниуд мөрддөг.
 
 Жишээ нь доорх кодыг уншихын тулд нэг бол хөндлөн скролл хэрэглэх, нэг бол өргөн дэлгэц ашиглах хэрэгтэй.
 
@@ -26,13 +24,13 @@
 
 ![](https://lh3.googleusercontent.com/VdKR6-_Ugy3FRgwbqGRz9FsoGM5QUn-jTbAxyMDwftDYJtM25FY6JDALYkgK3a_VF4GsGyjDvFDcSpoYiBn1YDt8N8FUZ_jOEHBOraqHWTKZ2xX_owznrlhCk6tcfxavwxP47DK9pXIM3uVq2FdKgmY)
 
-2. Хэрэгцээгүй хоосон мөрүүдийг арилгах
+### 2. Хэрэгцээгүй хоосон мөрүүдийг арилгах
 
 Жишээ нь catch ийн өмнө хоосон 2 мөр байна.
 
 ![](https://lh5.googleusercontent.com/M3OfAl_ia1jaYAGEGNstQlipZ-3VaxlDV3g2nYJQNXb7eoyJtNVtQDYMkRa-DQdn0AwjIlbdouHygNLXSrE-9JuTC_j_WjqxnAfpioC9ZAsfWEe6VHlu4k1rB5cqu7m78M_Uwly-wj4X7YYK1Q-2JRE)
 
-3. Хувьсагч зарлах
+### 3. Хувьсагч зарлах
 
 * Хувсагчийн нэрийг жижиг үсгээр эхлүүлж camel case ашиглах буюу хоёр дахь үг эхэлж буй үсгийг томоор бичнэ.
 
@@ -62,7 +60,7 @@ Try блок дотор хийсэн байдал:
 
 ![](https://lh3.googleusercontent.com/i8YMUE1vig1n-0P40sS-1x3kAcOo26EWCzoQqPXf4bMWB8SsVSKESIG2GJJvVKWHCv_NFGfOy4QqdlI4R5o57z0IL-VhyjK8xJuCsBWCmccZRVgbYJJbZOebI8G29rHGC9ywYYgKdzduU-d9xJ1yG4A)
 
-4. Лог
+### 4. Лог
 
 * Ямар дата дээр алдаа гарч байгааг лог текст дээр оруулах
 
@@ -88,7 +86,7 @@ Try блок дотор хийсэн байдал:
 
 ![](https://lh4.googleusercontent.com/D-OJDvNJsAR0LocBAPW8TVQtJEc7tX8nTb0TFCCSWPAiwTvKEN98klxRX4E3h8KkbUY8h-0KLN1TZEN5f2M5Xjv92GkRDnY9X5Y8r3u4-O2-YmBmRTzpAUa4khv6XENosXjuBneEBq0bwZ6bdB0nY-Q)
 
-5. Амжилтгүй хариу буцаах нөхцөлүүдээ аль болох дээр нь гаргах, амжилттай буцаах нөхцөлөө хамгийн сүүлрүү нь зөөх, ингэснээр амжилттай нөхцөлийн хэсэгрүү очих алдаа гаргах магадлалыг багасгана, мөн кодны indent-ийг багасгана.
+### 5. Амжилтгүй хариу буцаах нөхцөлүүдээ аль болох дээр нь гаргах, амжилттай буцаах нөхцөлөө хамгийн сүүлрүү нь зөөх, ингэснээр амжилттай нөхцөлийн хэсэгрүү очих алдаа гаргах магадлалыг багасгана, мөн кодны indent-ийг багасгана.
 
 Жишээ нь машиний мэдээлэл олдоогүй үед буцааж байгаа хэсгийг урд нь гаргах
 
